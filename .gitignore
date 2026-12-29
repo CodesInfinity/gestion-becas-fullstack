@@ -1,0 +1,36 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.log
+!.mvn/wrapper/maven-wrapper.jar
+
+# Spring Tools for Eclipse (STS) / Eclipse
+.project
+.classpath
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+.metadata/
+
+# Otros IDEs
+.idea/
+*.iml
+.vscode/
+
+# Frontend (React / Vite / Node)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Variables de entorno y secretos (sí se sube .env.example)
+.env
+.env.*
+!.env.example
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
